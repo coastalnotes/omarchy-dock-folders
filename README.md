@@ -74,3 +74,21 @@ This plugin keeps the `omarchy.dock` IPC target so Omarchy's layout commands kee
 ## Credits & License
 
 Built on top of Omarchy's built-in `omarchy.dock` plugin (`omacom/omarchy`). Released under the MIT License—see [LICENSE](LICENSE).
+
+
+## Dependencies
+
+This plugin has no external dependencies to install separately. It runs as an Omarchy shell plugin cloned from the built-in `omarchy.dock` plugin.
+
+## Removal
+
+To switch back to the built-in Omarchy dock and remove Dock Folders:
+
+```bash
+omarchy plugin disable coastalnotes.dock-folders
+omarchy plugin enable omarchy.dock
+omarchy restart shell
+omarchy plugin remove coastalnotes.dock-folders
+```
+
+You can also delete `~/.config/omarchy/dock-folders.json` if you no longer need your folder configuration.
