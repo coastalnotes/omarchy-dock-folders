@@ -1,0 +1,14 @@
+{
+  "folders": [
+    {
+      "id": "browsers",
+      "name": "Browsers",
+      "apps": [
+        "firefox",
+        "microsoft-edge",
+        "brave-browser",
+        "google-chrome"
+      ]
+    }
+  ]
+}

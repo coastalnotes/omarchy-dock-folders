@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "coastalnotes.dock-folders",
+  "name": "Dock Folders",
+  "version": "1.0.0",
+  "author": "coastalnotes",
+  "description": "Omarchy app dock with iOS-style folder containers that open on hover or click",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Dock.qml"
+  },
+  "omarchy": {
+    "clonedFrom": "omarchy.dock"
+  }
+}
