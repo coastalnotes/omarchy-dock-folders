@@ -5,6 +5,7 @@
   "version": "1.0.0",
   "author": "coastalnotes",
   "description": "Omarchy app dock with iOS-style folder containers that open on hover or click",
+  "license": "MIT",
   "kinds": [
     "service"
   ],
